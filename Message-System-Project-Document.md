@@ -43,7 +43,7 @@ When a player want to establish communication to anther players, it first need t
 
 The Organizer of Setup Match Message System is the one that receive connection request from communication requestor and then pass the request to Connection Request Replier and the connection request replier will be the one that reply to the connection request of communication requestor and also be the one that keep track connection information to later provide for Communicator to establish communication between communication requestor or in other words, route message to correct receiver. It is easy to imagine and see that organizer is a mail collector, connection request replier is mail center and communicator is mail transfer.
 
-### ## Code diagram
+### Code diagram
 
 The Setup Match Message System begin with the Organizer class:
 
