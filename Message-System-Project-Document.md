@@ -24,7 +24,7 @@ The library aims to provide a robust and flexible solution for multiplayer commu
 ## Building Block View
 *Note: both Setup Match Message System and Player Communication Message System are underdevelopment, they aren’t tested or fully develop all functions that they need to provide.
 
-### System context
+### System Context Diagram
  
 ![image](https://github.com/SparrowWithBrokenWing/Tic-Tac-Toe-game/assets/110517253/662bb732-57f1-4359-8341-64489a725a5f)
 
